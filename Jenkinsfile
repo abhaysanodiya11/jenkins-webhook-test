@@ -15,6 +15,7 @@ pipeline {
     post {
         success {
             echo 'Pipeline triggered by Github webhook!🚀'
+            echo 'Trigger successful!🎉'
         }
     }
 }
